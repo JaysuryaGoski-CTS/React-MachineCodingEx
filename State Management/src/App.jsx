@@ -2,6 +2,8 @@ import "./App.css";
 import ShoppingCart from "./pages/ShoppingCart";
 import PersistentTheme from "./pages/PersistentTheme";
 import { ThemeContextProvider } from "./components/ThemeContext";
+import { NotificationProvider } from "./components/NotificationContext";
+import DemoNotification from "./components/DemoNotification";
 function App() {
   return (
     <>
@@ -10,6 +12,9 @@ function App() {
 
         <ShoppingCart />
       </ThemeContextProvider>
+      <NotificationProvider>
+        <DemoNotification />
+      </NotificationProvider>
     </>
   );
 }
